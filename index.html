@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://unpkg.com/tailwindcss@^2/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container mx-auto p-4">
+        <h1 class="text-2xl font-bold mb-4">Pokemon API</h1>
+        <h2 id="pokemon-name" class="text-xl font-semibold"></h2>
+        <img id="pokemon-image" alt="Pokemon image">
+        <ul id="output"></ul>
+        <button id="prev" class="bg-blue-500 text-white px-4 py-2 rounded">Previous</button>
+        <button id="next" class="bg-blue-500 text-white px-4 py-2 rounded">Next</button>
+    </div>
+    <script src="fetch.js"></script>
+</body>
+</html>
